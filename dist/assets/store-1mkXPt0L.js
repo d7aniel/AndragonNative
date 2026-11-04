@@ -201,12 +201,12 @@ import{a as e,c as t,i as n,l as r,n as i,o as a,s as o,u as s}from"./dist-fuiL6
     return max(min(a,b),-max(a,b));
 }`},opSmoothUnion:{fn:`float opSmoothUnion( float a, float b, float k )
 {
-    k *= 4.0;
-    float h = max(k-abs(a-b),0.0);
-    return min(a, b) - h*h*0.25/k;
+    k *= 6.0;
+    float h = max( k-abs(a-b), 0.0 )/k;
+    return min(a,b) - h*h*h*k*(1.0/6.0);
 }`},opSmoothSubtraction:{fn:`float opSmoothSubtraction( float a, float b, float k )
 {
-    return -opSmoothUnion(a,-b,k);
+    return -opSmoothUnion(-a,b,k);
 }`,externalFns:[`opSmoothUnion`]},opSmoothIntersection:{fn:`float opSmoothIntersection( float a, float b, float k )
 {
     return -opSmoothUnion(-a,-b,k);
