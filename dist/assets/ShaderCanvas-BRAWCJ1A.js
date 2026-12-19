@@ -1,0 +1,1 @@
+import{i as e,s as t}from"./dist-sK8d3d4f.js";import{r as n,t as r}from"./store-THaEhrpy.js";var i=t(e(),1);function a(){let e=r(e=>e.shaderCode),t=r(e=>e.uniforms);return(0,i.useEffect)(()=>{n.updateShader(e,t)},[e,t]),console.log(`[ShaderCanvas (React component)] Updating code length:`,e?.length),null}export{a as default};

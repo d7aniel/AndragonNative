@@ -1,6 +1,6 @@
 [package]
 name = "Andragon"
-version = "0.1.0"
+version = "0.1.1"
 description = "A shader visual editor"
 authors = ["D7aniel"]
 license = ""
